@@ -1,0 +1,16 @@
+{
+  "name": "pulse-core",
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "start:server": "node init && bun run src/server/index.ts",
+    "demo": "bun run demo/demo-app.ts"
+  },
+  "dependencies": {
+    "dotenv": "^8.2.0",
+    "node-fetch": "^3.3.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0"
+  }
+}
